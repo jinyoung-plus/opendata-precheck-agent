@@ -8,3 +8,7 @@ __pycache__/
 
 # 편집기 설정
 .vscode/
+
+
+# 에이전트가 만든 결과물
+data/*_fixed.csv
